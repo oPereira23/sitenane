@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ari Papelaria Criativa</title>
+<meta name="claude:search" content="Loja online da Ari Papelaria Criativa. A pessoa escolhe agendas, cadernetas, canecas, adesivos, fotos e impressões, informa o tema, monta o pedido e envia a lista pronta pelo WhatsApp. Tem busca, destaques e categorias. Visual em tons pastel com os produtos como adesivos recortados. Catálogo, cardápio de produtos, loja com carrinho.">
+<meta name="description" content="Agendas, cadernetas, canecas, topos de bolo, adesivos e impressões personalizadas no tema que você escolher. Enviamos para todo o Brasil.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Nunito:wght@500;700;800&display=swap">
+<style>
+/* Paleta tirada da logo (rosa, amarelo da lâmpada) e das tabelas (menta, lilás). Paleta única nos dois temas. */
+:root{color-scheme:light;--rosa:#FFDFEE;--pink:#D3205F;--sol:#FCE08A;--menta:#BFE3D5;--lilas:#E0D1F3;--ink:#4A2A35;--gap:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--rosa);color:var(--ink);font:500 17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+body:has(dialog[open]){overflow:hidden}
+h1,h2,h3{font-family:Grandstander,"Trebuchet MS",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}img{max-width:100%;display:block}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 26px;border:0;border-radius:99px;background:var(--pink);color:#fff;font-weight:800;text-decoration:none}
+.cta:hover{background:#b01750}
+.in{max-width:1180px;margin-inline:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.fita{background:var(--menta);overflow:hidden;font-weight:700;font-size:15px}
+.fita div{display:flex;width:max-content;animation:anda 38s linear infinite}
+.fita:hover div{animation-play-state:paused}
+.fita span{padding:8px 34px;white-space:nowrap;position:relative}
+.fita span::after{content:"";position:absolute;right:-6px;top:50%;width:12px;height:12px;translate:0 -50%;background:var(--pink);clip-path:path("M6 11C1 8 0 5.500 0 3.500 0 1.500 1.500.500 3 .500 4.500.500 5.500 1.500 6 2.500 6.500 1.500 7.500.500 9 .500 10.500.500 12 1.500 12 3.500 12 5.500 11 8 6 11Z")}
+@keyframes anda{to{translate:-50% 0}}
+.topo{display:grid;grid-template-columns:auto minmax(0,440px) auto;align-items:center;justify-content:space-between;gap:12px 28px;padding:12px var(--gap)}
+.topo img{width:142px;height:auto}
+.busca{position:relative}.busca input{width:100%;min-height:50px;border:2px solid #d79ab5;border-radius:99px;background:#fff;padding:8px 52px 8px 22px;font-size:17px}
+.busca input::placeholder{color:#7d6570}.busca input::-webkit-search-cancel-button{display:none}
+.busca svg,.busca button{position:absolute;right:16px;top:50%;translate:0 -50%}.busca svg{pointer-events:none;color:var(--pink)}
+.busca button{right:4px;width:44px;height:44px;border:0;background:#fff;border-radius:50%;font-size:24px;line-height:1}
+.acoes{display:flex;gap:10px}
+.acoes>*{display:grid;place-items:center;width:52px;height:52px;border:0;border-radius:50%;background:#fff;color:var(--pink);position:relative}
+.acoes>*:hover{background:var(--sol)}
+.acoes b{position:absolute;right:-4px;top:-4px;min-width:24px;height:24px;padding:0 6px;border-radius:99px;background:var(--pink);color:#fff;font-size:14px;line-height:24px}
+.nav{position:sticky;top:0;z-index:5;background:var(--pink);overflow-x:auto;scrollbar-width:none}
+.nav div{display:flex;gap:2px;width:max-content;margin-inline:auto;padding:5px var(--gap)}
+.nav a{display:flex;align-items:center;gap:8px;min-height:46px;padding:4px 14px;border-radius:99px;color:#fff;font-weight:800;font-size:16px;text-decoration:none;white-space:nowrap}
+.nav img{width:30px;height:30px;object-fit:contain}
+.nav a:hover{background:#ffffff2e}.nav a:focus-visible{outline-color:#fff;outline-offset:-3px}
+@media(max-width:719px){.topo{grid-template-columns:minmax(0,1fr) auto}.busca{grid-column:1/-1;order:3}.topo img{width:118px}}
+</style>
+<div class="fita"><p class="so">Enviamos para todo o Brasil. Personalizamos no seu tema. Pedido pelo WhatsApp.</p><div id="fita" aria-hidden="true"></div></div>
+<header class="topo"><a href="#inicio"><img src="img/logo.webp" width="512" height="322" alt="Ari Papelaria Criativa"></a>
+<div class="busca" role="search"><input type="search" id="busca" aria-label="Buscar produtos" placeholder="O que você procura?" autocomplete="off" enterkeyhint="search"><svg id="lupa" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><button id="limpa" aria-label="Limpar busca" hidden>×</button></div>
+<div class="acoes"><a href="https://wa.me/5527997040583" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 21l1.500-4.800A9 9 0 1 1 8 19.500z"/><path d="M8.500 10.500h7M8.500 14h4.500"/></svg></a>
+<button id="abrir-topo" aria-label="Meu pedido"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 10h18l-2 10H5zM7.500 10 11 3.500M16.500 10 13 3.500M9.500 13.500v3M14.500 13.500v3"/></svg><b id="conta" hidden></b></button></div></header>
+<nav class="nav" aria-label="Categorias"><div>
+<a href="#agendas"><img src="img/agendaa6.webp" alt="">Agendas</a><a href="#cadernetas"><img src="img/kitbasico.webp" alt="">Cadernetas</a><a href="#canecas"><img src="img/canecacor.webp" alt="">Canecas e festas</a><a href="#adesivos"><img src="img/adesivo.webp" alt="">Adesivos</a><a href="#fotos"><img src="img/polaroide.webp" alt="">Fotos e impressões</a><a href="#negocio"><img src="img/bloco.webp" alt="">Para empresas</a></div></nav>
+<h1 class="so">Ari Papelaria Criativa: papelaria personalizada no seu tema</h1>
+
+<style>
+.car{position:relative}
+#trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;background:var(--c);padding:clamp(28px,3.500vw,48px) max(var(--gap),84px) clamp(64px,6vw,80px)}
+.slide .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.100fr);gap:clamp(16px,4vw,56px);align-items:center;height:100%}
+.slide h2{font-size:clamp(34px,5vw,62px);line-height:1}
+.slide p{margin:16px 0 24px;font-size:clamp(17px,1.500vw,20px);max-width:30em}
+.slide .figs{display:flex;justify-content:center;align-items:center;height:clamp(200px,31vw,400px)}
+.slide img{height:100%;object-fit:contain;filter:drop-shadow(0 6px 6px #4a2a3538)}
+.slide img:nth-child(1):not(:only-child){height:74%;max-width:48%;rotate:-7deg;margin-right:-5%}.slide img:nth-child(2){height:92%;max-width:60%;rotate:4deg}
+.seta{position:absolute;top:calc(50% - 40px);width:52px;height:52px;border:0;border-radius:50%;background:#fff;color:var(--pink);display:grid;place-items:center}
+.seta:hover{background:var(--pink);color:#fff}#ant{left:18px}#pro{right:18px}
+.pontos{position:absolute;bottom:14px;left:50%;translate:-50% 0;display:flex}
+.pontos button{width:34px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center}
+.pontos button::before{content:"";width:12px;height:12px;border-radius:99px;border:2px solid var(--ink);transition:width .2s}
+.pontos [aria-current=true]::before{width:26px;background:var(--ink)}
+@media(max-width:719px){.slide{padding:26px var(--gap) 66px}.slide .in{grid-template-columns:minmax(0,1fr);align-content:space-between}.slide .figs{height:min(56vw,300px)}.seta{top:auto;bottom:10px;width:46px;height:46px}.slide h2{font-size:clamp(32px,9.500vw,52px)}.slide p{margin:12px 0 18px}}
+.van{background:#fff;padding:26px var(--gap)}
+.van .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px}
+.van .in>div{display:grid;grid-template-columns:60px 1fr;gap:0 14px;align-content:center;line-height:1.350}
+.van img{width:60px;height:60px;object-fit:contain;grid-row:1/3;filter:drop-shadow(0 2px 2px #4a2a3533)}
+.van b{font:800 20px/1.100 Grandstander,sans-serif;align-self:end;padding-top:4px}
+@media(max-width:800px){.van .in{grid-template-columns:minmax(0,1fr)}}
+.cats{background:var(--rosa);padding:clamp(36px,4.500vw,60px) var(--gap) clamp(48px,6vw,76px);text-align:center}
+.cats h2{font-size:clamp(32px,3.600vw,46px)}
+.cats .in>div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 14px;margin-top:28px}
+.cats a{text-decoration:none;font-weight:800;line-height:1.200;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:10px;align-content:start}
+.cats i{display:grid;place-items:center;width:min(100%,150px);aspect-ratio:1;border-radius:50%;background:var(--c);border:5px solid #fff}
+.cats img{width:74%;height:74%;object-fit:contain;transition:transform .2s cubic-bezier(.2,.8,.3,1)}
+@media(hover:hover){.cats a:hover img{transform:scale(1.120) rotate(-4deg)}}
+@media(max-width:800px){.cats .in>div{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.faixa{background:var(--c);padding:clamp(40px,5vw,68px) var(--gap) clamp(52px,6vw,84px);position:relative}
+/* borda ondulada, como o papel recortado das tabelas da loja */
+.faixa::before,.como::before{content:"";position:absolute;left:0;right:0;top:-13px;height:14px;background:radial-gradient(circle at 14px 14px,var(--c) 13.5px,#0000 14px) 0 0/28px 14px repeat-x}
+.faixa .in{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,3.500vw,48px);align-items:center}
+.faixa h2{font-size:clamp(32px,3.300vw,42px)}.faixa h2+p{margin-top:12px;max-width:34em}
+.itens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.800vw,22px)}
+.item{display:flex;flex-direction:column;border:0;background:#fff;border-radius:24px;padding:8px 8px 16px;text-align:center;align-items:center}
+.item .fig{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);width:100%;height:clamp(150px,18vw,220px);padding:14px;border-radius:18px;background:var(--c);margin-bottom:14px}
+.item img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 3px 3px #4a2a3533);transition:transform .2s cubic-bezier(.2,.8,.3,1)}
+@media(hover:hover){.item:hover img{transform:rotate(-3deg) scale(1.050)}}
+.item b{font:800 19px/1.150 Grandstander,sans-serif;padding-inline:6px}
+.item .pr{margin-top:auto;padding-top:8px;line-height:1.200;font-size:15px}.item .pr strong{display:block;font-size:22px;font-weight:800;color:var(--pink)}
+.item .esc{margin-top:12px;display:inline-flex;align-items:center;min-height:44px;padding:6px 20px;border-radius:99px;background:var(--pink);color:#fff;font-weight:800;font-size:16px}
+.item:hover .esc{background:#b01750}
+@media(max-width:900px){.faixa .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.itens{grid-template-columns:repeat(2,minmax(0,1fr))}.item .fig{height:142px}.item b{font-size:17px}.item .esc{padding-inline:14px}
+.itens:not(#res) .item:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:8px;padding-bottom:8px;grid-template-rows:1fr auto auto 1fr}
+.itens:not(#res) .item:nth-child(3) .fig{grid-row:1/5;margin:0;height:164px}.itens:not(#res) .item:nth-child(3) b{align-self:end}.itens:not(#res) .item:nth-child(3) .esc{align-self:start;justify-self:center}}
+#resultado{--c:var(--sol);min-height:60vh}#resultado .in{grid-template-columns:minmax(0,1fr)}#resultado::before{display:none}
+@media(min-width:900px){#res{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#nada{max-width:34em}#nada .cta{margin-top:18px}
+[hidden]{display:none!important}
+</style>
+<section class="faixa" id="resultado" hidden><div class="in"><h2 id="rest" aria-live="polite"></h2><div class="itens" id="res"></div><div id="nada" hidden><p>Fazemos outros itens sob encomenda. Conte para a Ari o que você precisa.</p><a class="cta" id="nadazap" target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></div></section>
+<div id="vitrine">
+<section class="car" id="inicio" aria-label="Destaques"><div id="trilho" tabindex="0"></div>
+<button class="seta" id="ant" aria-label="Destaque anterior"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button><button class="seta" id="pro" aria-label="Próximo destaque"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button><div class="pontos" id="pontos"></div></section>
+<section class="van" aria-label="Vantagens"><div class="in">
+<div><img src="img/cadernod.webp" alt=""><b>No tema que você quiser</b><span>Escolha as cores, o tema e o nome</span></div>
+<div><img src="img/presente.webp" alt=""><b>Enviamos para todo o Brasil</b><span>Informe seu CEP para combinar o frete</span></div>
+<div><img src="img/blocos.webp" alt=""><b>Pedido pelo WhatsApp</b><span>Sua lista chega pronta para a Ari</span></div></div></section>
+<section class="cats"><div class="in"><h2>O que você procura?</h2><div id="cats"></div></div></section>
+<main id="catalogo"></main>
+</div>
+<style>
+.como{--c:#fff;background:#fff;position:relative;padding:clamp(48px,6vw,88px) var(--gap)}
+.como h2{font-size:clamp(32px,3.6vw,46px)}
+.como ol{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(20px,4vw,56px);counter-reset:p}
+.como li{counter-increment:p}
+.como li::before{content:counter(p);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--sol);font:800 26px/1 Grandstander,sans-serif;padding-top:5px;margin-bottom:14px}
+.como h3{font-size:23px;margin-bottom:6px}
+.sob{background:var(--rosa);padding:clamp(40px,5vw,72px) var(--gap)}.sob .in{display:grid;grid-template-columns:auto minmax(0,560px);justify-content:center;align-items:center;gap:clamp(20px,5vw,72px)}.sob img{width:clamp(110px,22vw,250px);rotate:-6deg;filter:drop-shadow(0 5px 5px #4a2a3533)}.sob h2{font-size:clamp(28px,3.500vw,44px)}.sob p{margin:12px 0 22px}@media(max-width:560px){.sob .in{grid-template-columns:minmax(0,1fr)}}
+.pe{background:var(--pink);color:#fff;padding:clamp(40px,5vw,72px) var(--gap) 110px}
+.pe .in{display:flex;flex-wrap:wrap;gap:28px 64px;justify-content:space-between;align-items:end}
+.pe h2{font-size:clamp(30px,3.6vw,46px);max-width:14em}.pe p{margin-top:12px}
+.pe a{display:block;padding:9px 0;font-weight:800;text-underline-offset:4px}
+.pe :focus-visible{outline-color:#fff}
+@media(max-width:700px){.como ol{grid-template-columns:minmax(0,1fr)}.como li{display:grid;grid-template-columns:52px 1fr;column-gap:16px}.como li::before{grid-row:1/3}}
+</style>
+<section class="como"><div class="in"><h2>Como fazer seu pedido</h2><ol>
+<li><h3>Escolha e personalize</h3><p>Selecione tamanho, modelo e quantidade. Escreva o tema, as cores e o nome que vão no produto.</p></li>
+<li><h3>Envie pelo WhatsApp</h3><p>A conversa abre com a lista, os valores e seus dados já escritos. É só apertar enviar.</p></li>
+<li><h3>Combine os detalhes</h3><p>A Ari confirma com você o prazo, o frete e a forma de pagamento.</p></li></ol></div></section>
+<section class="sob"><div class="in"><img src="img/agendaa5.webp" alt=""><div><h2>Quer algo que não está aqui?</h2><p>A Ari também faz planners, sublimação, brindes corporativos e outros itens de papelaria criativa. Conte sua ideia e peça um orçamento.</p><a class="cta" href="https://wa.me/5527997040583?text=Ol%C3%A1%2C%20Ari!%20Quero%20um%20or%C3%A7amento%20para%3A%20" target="_blank" rel="noopener">Pedir orçamento</a></div></div></section>
+<footer class="pe"><div class="in"><div><h2>Enviamos para todo o Brasil</h2><p>Ari Papelaria Criativa, por Ariane Costa. Espírito Santo.</p></div>
+<div><a href="https://wa.me/5527997040583" target="_blank" rel="noopener">WhatsApp (27) 99704-0583</a><a href="https://www.instagram.com/ari.papelaria.criativa" target="_blank" rel="noopener">Instagram @ari.papelaria.criativa</a></div></div></footer>
+
+<style>
+.barra{position:fixed;z-index:6;left:50%;translate:-50% 0;bottom:max(14px,env(safe-area-inset-bottom));width:min(440px,calc(100% - 28px));justify-content:space-between;min-height:58px;box-shadow:0 0 0 3px #fff,0 8px 22px #4a2a3555}
+.barra[hidden]{display:none}
+dialog{border:0;padding:0;color:inherit;background:#fff;width:min(560px,100%);max-width:none;max-height:92dvh;margin:auto;border-radius:26px;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#4a2a3599}
+dialog[open]{animation:sobe .24s cubic-bezier(.2,.8,.3,1)}@keyframes sobe{from{transform:translateY(28px);opacity:0}}
+@media(max-width:600px){dialog{margin:auto 0 0;border-radius:26px 26px 0 0;width:100%}}
+.x{position:absolute;z-index:2;right:12px;top:12px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;font-size:26px;line-height:1}
+.dtop{background:var(--c);padding:20px;height:210px;display:grid;place-items:center}
+.dtop img{height:170px;width:100%;object-fit:contain;filter:drop-shadow(0 4px 4px #4a2a3533)}
+.corpo{padding:22px 20px 0}.corpo h2{font-size:28px}
+.corpo ul{margin:10px 0 0;padding-left:20px}.corpo ul::marker,.corpo li::marker{color:var(--pink)}
+fieldset{border:0;padding:0;margin:20px 0 0}legend,.rot{display:block;padding:0;font-weight:800;margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops label{position:relative;display:flex;gap:8px;align-items:center;min-height:46px;padding:8px 16px;border:2px solid #dcc3cd;border-radius:14px;cursor:pointer;line-height:1.2}
+.ops small{font-size:15px;color:#7a5562}
+.ops input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ops label:has(:checked){border-color:var(--pink);background:#FFEAF2;font-weight:800}
+.ops label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.txt{width:100%;min-height:50px;padding:10px 14px;border:2px solid #b98fa0;border-radius:14px;background:#fff;font-size:17px}
+.txt::placeholder{color:#7d6570}.campo{margin-top:18px}
+.fim{position:sticky;bottom:0;background:#fff;margin-top:22px;padding:14px 20px max(16px,env(safe-area-inset-bottom));border-top:2px solid #f3dbe5;display:flex;gap:12px;align-items:center}
+.fim .cta{flex:1;padding-inline:14px}
+.qtd{display:inline-flex;border:2px solid #b98fa0;border-radius:99px;overflow:hidden;flex:none}
+.qtd button{width:44px;height:46px;border:0;background:none;font-size:22px;font-weight:800}
+.qtd input{width:48px;border:0;text-align:center;font-weight:800;background:none;appearance:textfield;font-size:17px}
+.qtd input::-webkit-inner-spin-button{appearance:none}
+.linha{display:grid;grid-template-columns:64px 1fr auto;gap:4px 14px;padding:16px 0;border-bottom:2px solid #f3dbe5}
+.linha img{width:64px;height:64px;object-fit:contain;grid-row:1/3}
+.linha p{font-size:15px;color:#6d4855;overflow-wrap:anywhere}.linha .v{font-weight:800;white-space:nowrap}
+.linha .pq{grid-column:2/4;display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.tirar{border:0;background:none;text-decoration:underline;min-height:44px;font-size:16px}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0 4px;font:800 24px/1.1 Grandstander,sans-serif}
+.nota{font-size:15px;color:#6d4855}
+.erro{color:#a8123f;font-weight:700;margin-top:6px}.erro:empty{display:none}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:500 16px/1.45 Nunito,sans-serif;background:#DDF6DC;border-radius:14px;padding:14px;margin:8px 0 0}
+summary{cursor:pointer;font-weight:800;padding:12px 0}
+.vazio{text-align:center;padding:26px 0 34px}.vazio img{width:150px;margin:0 auto 16px}.vazio p{margin:8px 0 20px}
+</style>
+<button class="cta barra" id="barra" hidden></button>
+<dialog id="dp" aria-labelledby="dpt"></dialog>
+<dialog id="dc" aria-labelledby="dct"></dialog>
+
+<script>
+{
+/* ===== DADOS DA LOJA: mude preços e produtos aqui ===== */
+const ZAP='5527997040583';
+const ELA=['Com elástico','Sem elástico'];
+/* g: grupos de opções | p: preço conforme as escolhas (posição de cada opção) | extra: adicionais por unidade | apartir: preço inicial */
+const P={
+agenda:{n:'Agenda 2027',cor:'menta',i:s=>s[0]?'agendaa5':'agendaa6',capa:'agendaa6',g:[['Tamanho',['A6 (10x16 cm)','A5 (15x21 cm)']],['Miolo',['1 dia por página','2 dias por página']],['Fechamento',ELA]],p:s=>[[120,95],[165,135]][s[0]][s[1]],f:()=>['Planejamento anual e financeiro completo','Capa personalizada','Chaveirinho']},
+caderno:{n:'Caderno brochura',cor:'menta',i:s=>['cadernop','cadernog','cadernod'][s[0]],g:[['Modelo',['Tamanho P','Tamanho G com pauta','Tamanho G para desenho']]],p:s=>[30,60,60][s[0]],f:()=>['Capa personalizada']},
+caderneta:{n:'Caderneta de saúde do zero',cor:'sol',i:s=>s[0]?'cadcompleta':'cadbasica',g:[['Modelo',['Básica','Completa']]],p:s=>[90,120][s[0]],f:s=>[['Capas duras personalizadas no tema','Miolo padrão','Fechamento em elástico','Tassel'],['Capas duras personalizadas no tema','Miolo padrão','Folha de controle de consultas','Anotações','Fechamento em elástico','Chaveiro personalizado']][s[0]]},
+kit:{n:'Kit maternidade',cor:'sol',i:s=>s[0]?'kitcompleto':'kitbasico',g:[['Kit',['Básico','Completo']]],p:s=>[255,360][s[0]],f:s=>[s[0]?'Caderneta de saúde completa':'Caderneta de saúde','Livro do bebê','Álbum de mesversário']},
+reforma:{n:'Reforma de caderneta',cor:'sol',i:s=>s[0]?'reformac':'reformab',g:[['Modelo',['Básica','Completa']]],p:s=>[70,95][s[0]],f:s=>['Capas duras personalizadas','Fechamento em elástico',...(s[0]?['Chaveiro personalizado','Bolsinho interno porta-documentos','Primeira página com dados da criança','Controle de consultas e anotações']:[])]},
+caneca:{n:'Caneca de porcelana',cor:'rosa',i:s=>s[0]?'canecacor':'caneca',capa:'canecacor',g:[['Modelo',['Branca com alça branca','Branca com alça e interior coloridos']]],p:s=>[40,45][s[0]],extra:[['Embalagem de presente',12]],f:()=>[]},
+topo:{n:'Topo de bolo',cor:'rosa',i:s=>s[0]?'topo3d':'topo',capa:'topo',apartir:1,g:[['Modelo',['Simples impresso','3D em camadas']]],p:s=>[25,35][s[0]],f:()=>['O valor final depende do tema e dos detalhes']},
+adesivo:{n:'Adesivos unitários',cor:'lilas',i:()=>'adesivo',g:[['Formato',['Redondo','Quadrado']],['Tamanho',['4x4 cm','5x5 cm','6x6 cm','7x7 cm']]],p:s=>[.6,.8,1,1.5][s[1]],q:10,f:()=>['Preço por adesivo']},
+cartela:{n:'Cartela de adesivos',cor:'lilas',i:()=>'cartela',g:[['Formato',['Redondo','Quadrado']],['Tamanho da cartela',['10x15 cm','15x20 cm','20x30 cm']]],p:s=>[12,20,35][s[1]],f:()=>[]},
+etiqueta:{n:'Etiquetas escolares',cor:'lilas',i:()=>'etiquetas.svg',g:[['Quantidade',['Kit com 180','Meio kit com 90']]],p:s=>[75,40][s[0]],f:s=>['Papel adesivo fotográfico, em qualquer tema',...(s[0]?['Três tamanhos: 8x5, 5x3 e 5x1,3 cm']:['20 etiquetas 8x5 cm, para livros, cadernos e agendas','60 etiquetas 5x3 cm, para borracha, régua e apontador','100 etiquetas 5x1,3 cm, para lápis e canetinha'])]},
+foto:{n:'Fotos',cor:'menta',i:s=>s[1]?'geladeira':s[0]?'fotos':'polaroide',capa:'fotos',obs:1,g:[['Tamanho',['Polaroide','5x5 cm','8x8 cm','10x10 cm','10x15 cm','15x20 cm','20x30 cm']],['Acabamento',['Tradicional','Com ímã']]],p:s=>[[2.5,5.5],[1.5,4],[3,6.5],[4.5,7.5],[5.5,8.5],[8,17],[12,28]][s[0]][s[1]],f:()=>['Preço por foto. Você envia as imagens pelo WhatsApp']},
+impressao:{n:'Impressões',cor:'menta',i:s=>s[0]>1?'papel':'impressora',obs:1,g:[['Tipo',['Comum preto e branco','Comum colorida','Papel fotográfico brilho','Papel fotográfico fosco','Fotográfico adesivo']]],p:s=>[2,3,9,9,12][s[0]],extra:[['Laminação',3],['Já recortado',5,1]],f:()=>['Preço por folha. Você envia o arquivo pelo WhatsApp']},
+bloco:{n:'Bloco de pedidos',cor:'sol',i:s=>s[0]?'blocos':'bloco',g:[['Folhas',['50 folhas','100 folhas']],['Tamanho',['10x15 cm','15x20 cm','20x30 cm']]],p:s=>[[17,22,28],[22,27,38]][s[0]][s[1]],f:()=>[]},
+visita:{n:'Cartão de visita',cor:'sol',i:()=>'cartao',g:[['Papel fotográfico 180 g',['Brilhoso','Fosco']],['Quantidade',['100 un.','200 un.','500 un.','1000 un.']]],p:s=>[54,95,220,450][s[1]],f:()=>['Impressão colorida só na frente (4x0)']},
+fidelidade:{n:'Cartão fidelidade',cor:'sol',i:()=>'fidelidade',g:[['Quantidade',['100 un.','200 un.','500 un.']]],p:s=>[140,165,240][s[0]],f:()=>[]}
+};
+/* seções: cada item é [produto, opções já marcadas (null = livre), nome no cartão] */
+const S=[
+['agendas','Agendas e cadernos','A agenda de 2027 já está disponível, com a capa do seu jeito.',[['agenda',[0,null,null],'Agenda 2027 A6'],['agenda',[1,null,null],'Agenda 2027 A5'],['caderno']]],
+['cadernetas','Cadernetas e&nbsp;maternidade','Para guardar a saúde e as lembranças do bebê, com capa nova ou reforma da que você já tem.',[['caderneta'],['kit'],['reforma']]],
+['canecas','Canecas e festas','Para presentear e para decorar a mesa do bolo.',[['caneca'],['topo',[0],'Topo de bolo simples'],['topo',[1],'Topo de bolo 3D']]],
+['adesivos','Adesivos e etiquetas','Por unidade, em cartela ou em kit para o material escolar.',[['adesivo'],['cartela'],['etiqueta']]],
+['fotos','Fotos e impressões','Revele suas fotos, com ou sem ímã, e imprima em papel comum ou fotográfico.',[['foto',[null,0],'Fotos'],['foto',[null,1],'Fotos com ímã'],['impressao']]],
+['negocio','Para o seu negócio','Blocos e cartões com a cara da sua marca.',[['bloco'],['visita'],['fidelidade']]]];
+const IC=['agendaa6','kitcompleto','canecacor','cartela','fotos','bloco'];
+/* destaques do topo */
+const D=[
+['menta','Agenda 2027 com a sua capa',()=>`Planejamento anual e financeiro completo, nos tamanhos A6 e A5. A partir de ${R(menor(P.agenda))}.`,'agenda',['agendaa6','agendaa5']],
+['sol','Kit maternidade no tema do bebê',()=>`Caderneta de saúde, livro do bebê e álbum de mesversário. A partir de ${R(menor(P.kit))}.`,'kit',['kitcompleto']],
+['lilas','Material escolar com o nome da criança',()=>`180 etiquetas adesivas em três tamanhos, no tema que você escolher, por ${R(P.etiqueta.p([0]))}.`,'etiqueta',['cadernop','etiquetas.svg']],
+['rosa','Caneca pronta para presentear',()=>`Porcelana personalizada, com embalagem de presente opcional. A partir de ${R(menor(P.caneca))}.`,'caneca',['presente','canecacor']]];
+/* ===== FIM DOS DADOS ===== */
+
+const $=i=>document.getElementById(i),R=v=>'R$\u00a0'+v.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+,)/g,'.');
+const E=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const src=n=>'img/'+(n.includes('.')?n:n+'.webp');
+const todas=p=>p.g.reduce((a,[,o])=>a.flatMap(s=>o.map((_,i)=>[...s,i])),[[]]);
+const menor=(p,f=[])=>Math.min(...todas(p).filter(s=>s.every((v,i)=>f[i]==null||f[i]===v)).map(p.p));
+const ini=(p,f=[])=>p.g.map((_,i)=>f[i]??0);
+const cartao=([k,f,n])=>{const p=P[k];return `<button class="item" data-p="${k}" data-s="${ini(p,f)}" style="--c:var(--${p.cor})"><span class="fig"><img src="${src(f?p.i(ini(p,f)):p.capa||p.i(ini(p)))}" alt="" loading="lazy"></span><b>${n||p.n}</b><span class="pr">a partir de <strong>${R(menor(p,f))}</strong></span><span class="esc">Personalizar</span></button>`};
+$('catalogo').innerHTML=S.map(([id,t,d,l])=>`<section class="faixa" id="${id}" style="--c:var(--${P[l[0][0]].cor})"><div class="in"><div><h2>${t}</h2><p>${d}</p></div><div class="itens">${l.map(cartao).join('')}</div></div></section>`).join('');
+$('cats').innerHTML=S.map(([id,t,,l],i)=>`<a href="#${id}" style="--c:var(--${['menta','sol','lilas'][i%3]})"><i><img src="${src(IC[i])}" alt=""></i>${t}</a>`).join('');
+$('fita').innerHTML=['Enviamos para todo o Brasil','Personalizamos no seu tema','Agendas 2027 disponíveis','Finalize o pedido pelo WhatsApp'].map(t=>`<span>${t}</span>`).join('').repeat(6);
+
+/* destaques */
+const T=$('trilho');T.innerHTML=D.map(([c,t,d,k,im],i)=>`<div class="slide" role="group" aria-label="${i+1} de ${D.length}" style="--c:var(--${c})"><div class="in"><div><h2>${t}</h2><p>${d()}</p><button class="cta" data-p="${k}">Personalizar</button></div><div class="figs">${im.map(n=>`<img src="${src(n)}" alt="">`).join('')}</div></div></div>`).join('');
+$('pontos').innerHTML=D.map((d,i)=>`<button data-v="${i}" aria-label="Ver destaque ${i+1}"></button>`).join('');
+const pos=()=>Math.round(T.scrollLeft/(T.clientWidth||1)),ir=n=>T.scrollTo({left:(n+D.length)%D.length*T.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const marca=()=>[...$('pontos').children].forEach((b,i)=>b.setAttribute('aria-current',i===pos()));marca();
+T.addEventListener('scroll',marca,{passive:true});$('ant').onclick=()=>ir(pos()-1);$('pro').onclick=()=>ir(pos()+1);$('pontos').onclick=e=>{if(e.target.dataset.v)ir(+e.target.dataset.v)};
+T.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();ir(pos()+d)}});
+
+/* busca: ignora acento e maiúscula, e aceita plural */
+const limpo=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const IDX=S.flatMap(([,t,,l])=>l.map(x=>[x,limpo([t,x[2]||'',P[x[0]].n,...P[x[0]].g.flatMap(([n,o])=>[n,...o]),...P[x[0]].f(ini(P[x[0]],x[1]))].join(' '))]));
+const buscar=()=>{const q=$('busca').value.trim(),on=!!q;$('vitrine').hidden=on;$('resultado').hidden=!on;$('limpa').hidden=!on;$('lupa').style.display=on?'none':'';if(!on)return;
+const w=limpo(q).split(/\s+/).map(x=>x.length>3?x.replace(/(oe|e)?s$/,''):x),a=IDX.filter(([,t])=>w.every(x=>t.includes(x))).map(x=>x[0]);
+$('rest').textContent=a.length?`${a.length} ${a.length===1?'resultado':'resultados'} para "${q}"`:`Não encontramos "${q}"`;$('res').innerHTML=a.map(cartao).join('');$('nada').hidden=!!a.length;$('nadazap').href=`https://wa.me/${ZAP}?text=${encodeURIComponent(`Olá, Ari! Vocês fazem ${q}?`)}`};
+const sair=()=>{$('busca').value='';buscar()};
+$('busca').addEventListener('input',buscar);$('limpa').onclick=()=>{sair();$('busca').focus()};
+document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))sair()},true);buscar();
+
+/* carrinho: fica salvo só no aparelho do cliente */
+const VAZIO={itens:[],nome:'',ent:0,cid:'',data:'',obs:''};let C={...VAZIO};
+try{C={...VAZIO,...JSON.parse(localStorage.getItem('ari-pedido')||'{}')};C.itens=C.itens.filter(x=>P[x.k]&&x.s.length===P[x.k].g.length&&P[x.k].p(x.s)>0)}catch(e){C={...VAZIO}}
+const salvar=()=>{try{localStorage.setItem('ari-pedido',JSON.stringify(C))}catch(e){}};
+const unit=x=>P[x.k].p(x.s)+(P[x.k].extra||[]).reduce((a,e,i)=>a+(x.e[i]?e[1]:0),0);
+const aprox=x=>!!P[x.k].apartir||(P[x.k].extra||[]).some((e,i)=>x.e[i]&&e[2]);
+const val=x=>(aprox(x)?'a partir de ':'')+R(unit(x)*x.q);
+const desc=x=>[...P[x.k].g.map(([,o],i)=>o[x.s[i]]),...(P[x.k].extra||[]).filter((_,i)=>x.e[i]).map(e=>e[0])].join(', ');
+const total=()=>C.itens.reduce((a,x)=>a+unit(x)*x.q,0),alguma=()=>C.itens.some(aprox);
+const barra=()=>{const n=C.itens.length;$('barra').hidden=!n;$('barra').innerHTML=`<span>Ver meu pedido (${n} ${n===1?'item':'itens'})</span><span>${R(total())}</span>`;$('conta').hidden=!n;$('conta').textContent=n;$('abrir-topo').setAttribute('aria-label',n?`Meu pedido, ${n} ${n===1?'item':'itens'}`:'Meu pedido');salvar()};
+const inteiro=v=>Math.min(9999,Math.max(1,parseInt(v)||1));
+const qtd=(q,id)=>`<span class="qtd"><button type="button" data-d="-1" aria-label="Diminuir">−</button><input id="${id}" type="number" inputmode="numeric" min="1" value="${q}" aria-label="Quantidade"><button type="button" data-d="1" aria-label="Aumentar">+</button></span>`;
+
+/* janela do produto */
+let A;
+const abrir=(k,s0)=>{const p=P[k];A={k,s:s0||p.g.map(()=>0),e:(p.extra||[]).map(()=>false),q:p.q||1,t:''};
+$('dp').innerHTML=`<button class="x" aria-label="Fechar">×</button><div class="dtop" style="--c:var(--${p.cor})"><img id="dpi" alt=""></div><div class="corpo"><h2 id="dpt" tabindex="-1" autofocus>${p.n}</h2><ul id="dpf"></ul>
+${p.g.map(([n,o],i)=>`<fieldset><legend>${n}</legend><div class="ops">${o.map((l,j)=>`<label><input type="radio" name="g${i}" id="g${i}-${j}" value="${j}" ${j===A.s[i]?'checked':''}><span>${l}</span>${p.g.length===1?`<small>${R(p.p([j]))}</small>`:''}</label>`).join('')}</div></fieldset>`).join('')}
+${p.extra?`<fieldset><legend>Adicionais</legend><div class="ops">${p.extra.map(([l,v,a],i)=>`<label><input type="checkbox" name="e${i}" id="e${i}"><span>${l}</span><small>+ ${a?'a partir de ':''}${R(v)}</small></label>`).join('')}</div></fieldset>`:''}
+<div class="campo"><label class="rot" for="tema">${p.obs?'Observação (opcional)':'Tema, cores e nome'}</label><input class="txt" id="tema" maxlength="200" autocomplete="off" placeholder="${p.obs?'Ex.: imprimir frente e verso':k==='bloco'||k==='visita'||k==='fidelidade'?'Ex.: logo e cores da minha loja':'Ex.: jardim encantado, lilás, Helena'}"></div></div>
+<div class="fim">${qtd(A.q,'dpq')}<button class="cta" id="add"></button></div>`;
+pinta();$('dp').showModal();$('dp').scrollTop=0};
+const pinta=()=>{const p=P[A.k],f=p.f(A.s);$('dpi').src=src(p.i(A.s));$('dpf').innerHTML=f.map(t=>`<li>${t}</li>`).join('');$('dpf').hidden=!f.length;$('add').textContent='Adicionar '+R(unit(A)*A.q)};
+$('dp').addEventListener('input',e=>{const t=e.target;if(t.type==='radio')A.s[+t.name.slice(1)]=+t.value;else if(t.type==='checkbox')A.e[+t.name.slice(1)]=t.checked;else if(t.id==='tema')A.t=t.value;else if(t.id==='dpq')A.q=inteiro(t.value);pinta()});
+$('dp').addEventListener('focusout',e=>{if(e.target.id==='dpq')e.target.value=A.q});
+$('dp').addEventListener('click',e=>{const d=e.target.dataset.d;if(d){A.q=inteiro(A.q+ +d);$('dpq').value=A.q;pinta()}
+if(e.target.id==='add'){A.t=A.t.trim();const ig=C.itens.find(x=>x.k===A.k&&x.t===A.t&&x.s.join()===A.s.join()&&x.e.join()===A.e.join());if(ig)ig.q=inteiro(ig.q+A.q);else C.itens.push(A);barra();$('dp').close()}});
+
+/* mensagem do WhatsApp */
+const dataBR=d=>d.split('-').reverse().join('/');
+const msg=()=>['Olá, Ari! Quero fazer este pedido:','',...C.itens.flatMap(x=>[`*${x.q}x ${P[x.k].n}* (${desc(x)}): ${val(x)}`,...(x.t?[`${P[x.k].obs?'Obs.':'Personalização'}: ${x.t}`]:[]),'']),
+`*Total${alguma()?' a partir de':''}: ${R(total())}* (sem frete)`,'',`Nome: ${C.nome.trim()}`,`Entrega: ${C.ent?'quero combinar a retirada':'envio'+(C.cid.trim()?' para '+C.cid.trim():'')}`,...(C.data?[`Preciso até: ${dataBR(C.data)}`]:[]),...(C.obs.trim()?[`Observação: ${C.obs.trim()}`]:[]),'','Pode me confirmar o prazo, o frete e a forma de pagamento?'].join('\n').replace(/\u00a0/g,' ');
+
+/* janela do pedido */
+const lista=()=>C.itens.map((x,i)=>`<div class="linha"><img src="${src(P[x.k].i(x.s))}" alt=""><div><b>${P[x.k].n}</b><p>${desc(x)}</p>${x.t?`<p>${E(x.t)}</p>`:''}</div><span class="v">${R(unit(x)*x.q)}</span><div class="pq" data-i="${i}">${qtd(x.q,'q'+i)}<button class="tirar" data-r="${i}">Remover</button></div></div>`).join('');
+const soma=()=>{$('soma').innerHTML=`<span>Total${alguma()?' a partir de':''}</span><span>${R(total())}</span>`;$('prev').textContent=msg();$('zap').href=`https://wa.me/${ZAP}?text=${encodeURIComponent(msg())}`;barra()};
+const pedido=()=>{const ch='<button class="x" aria-label="Fechar">×</button>';
+if(!C.itens.length){$('dc').innerHTML=ch+`<div class="corpo"><h2 id="dct">Meu pedido</h2><div class="vazio"><img src="img/blocos.webp" alt=""><h3>Sua lista está vazia</h3><p>Escolha um produto para começar.</p><button class="cta" data-f>Escolher produtos</button></div></div>`;barra();return}
+$('dc').innerHTML=ch+`<div class="corpo"><h2 id="dct" tabindex="-1" autofocus>Meu pedido</h2><div id="lista">${lista()}</div><div class="total" id="soma"></div><p class="nota">O frete e o pagamento são combinados pelo WhatsApp.</p>
+<div class="campo"><label class="rot" for="nome">Seu nome</label><input class="txt" id="nome" autocomplete="name" maxlength="80" value="${E(C.nome)}" aria-describedby="erro"><p class="erro" id="erro" role="alert"></p></div>
+<fieldset><legend>Entrega</legend><div class="ops">${['Receber por envio','Combinar retirada'].map((l,i)=>`<label><input type="radio" name="ent" id="ent${i}" value="${i}" ${C.ent===i?'checked':''}><span>${l}</span></label>`).join('')}</div></fieldset>
+<div class="campo" id="ccid" ${C.ent?'hidden':''}><label class="rot" for="cid">Cidade e CEP</label><input class="txt" id="cid" maxlength="80" placeholder="Ex.: Vitória, 29000-000" value="${E(C.cid)}"></div>
+<div class="campo"><label class="rot" for="data">Precisa para quando? (opcional)</label><input class="txt" id="data" type="date" value="${E(C.data)}"></div>
+<div class="campo"><label class="rot" for="obs">Observação (opcional)</label><input class="txt" id="obs" maxlength="300" value="${E(C.obs)}"></div>
+<details class="campo"><summary>Ver a mensagem que será enviada</summary><pre id="prev"></pre><button class="tirar" id="copiar" type="button">Copiar mensagem</button></details></div>
+<div class="fim"><a class="cta" id="zap" target="_blank" rel="noopener">Enviar pelo WhatsApp</a></div>`;soma()};
+const verPedido=()=>{pedido();$('dc').showModal();$('dc').scrollTop=0};
+$('dc').addEventListener('input',e=>{const t=e.target,l=t.closest('[data-i]');if(l){const x=C.itens[l.dataset.i];x.q=inteiro(t.value);l.parentNode.querySelector('.v').textContent=R(unit(x)*x.q)}else if(t.name==='ent'){C.ent=+t.value;$('ccid').hidden=!!C.ent}else if(t.id in C){C[t.id]=t.value;if(t.id==='nome')$('erro').textContent=''}soma()});
+$('dc').addEventListener('focusout',e=>{const l=e.target.closest('[data-i]');if(l&&e.target.type==='number')e.target.value=C.itens[l.dataset.i].q});
+$('dc').addEventListener('click',e=>{const t=e.target;if(t.dataset.d){const l=t.closest('[data-i]'),x=C.itens[l.dataset.i];x.q=inteiro(x.q+ +t.dataset.d);l.querySelector('input').value=x.q;l.parentNode.querySelector('.v').textContent=R(unit(x)*x.q);soma()}
+if(t.dataset.r){C.itens.splice(+t.dataset.r,1);if(C.itens.length){$('lista').innerHTML=lista();soma()}else pedido()}
+if('f' in t.dataset)$('dc').close();
+if(t.id==='copiar')navigator.clipboard.writeText(msg()).then(()=>t.textContent='Mensagem copiada',()=>t.textContent='Não deu para copiar. Selecione o texto acima');
+if(t.id==='zap'&&!C.nome.trim()){e.preventDefault();$('erro').textContent='Escreva seu nome para enviar o pedido.';$('nome').focus()}});
+for(const d of[$('dp'),$('dc')])d.addEventListener('click',e=>{if(e.target===d||e.target.className==='x')d.close()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)abrir(b.dataset.p,b.dataset.s?.split(',').map(Number))});
+$('barra').onclick=$('abrir-topo').onclick=verPedido;barra();
+}
+</script>
+</body>
+</html>
