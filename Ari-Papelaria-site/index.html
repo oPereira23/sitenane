@@ -37,7 +37,7 @@ a{color:inherit}
 .fita span::after{content:"";position:absolute;right:-6px;top:50%;width:12px;height:12px;translate:0 -50%;background:var(--pink);clip-path:path("M6 11C1 8 0 5.500 0 3.500 0 1.500 1.500.500 3 .500 4.500.500 5.500 1.500 6 2.500 6.500 1.500 7.500.500 9 .500 10.500.500 12 1.500 12 3.500 12 5.500 11 8 6 11Z")}
 @keyframes anda{to{translate:-50% 0}}
 .topo{display:grid;grid-template-columns:auto minmax(0,440px) auto;align-items:center;justify-content:space-between;gap:12px 28px;padding:12px var(--gap)}
-.topo img{width:142px;height:auto}
+.topo img{width:178px;height:auto}
 .busca{position:relative}.busca input{width:100%;min-height:50px;border:2px solid #d79ab5;border-radius:99px;background:#fff;padding:8px 52px 8px 22px;font-size:17px}
 .busca input::placeholder{color:#7d6570}.busca input::-webkit-search-cancel-button{display:none}
 .busca svg,.busca button{position:absolute;right:16px;top:50%;translate:0 -50%}.busca svg{pointer-events:none;color:var(--pink)}
@@ -51,10 +51,10 @@ a{color:inherit}
 .nav a{display:flex;align-items:center;gap:8px;min-height:46px;padding:4px 14px;border-radius:99px;color:#fff;font-weight:800;font-size:16px;text-decoration:none;white-space:nowrap}
 .nav img{width:30px;height:30px;object-fit:contain}
 .nav a:hover{background:#ffffff2e}.nav a:focus-visible{outline-color:#fff;outline-offset:-3px}
-@media(max-width:719px){.topo{grid-template-columns:minmax(0,1fr) auto}.busca{grid-column:1/-1;order:3}.topo img{width:118px}}
+@media(max-width:719px){.topo{grid-template-columns:minmax(0,1fr) auto}.busca{grid-column:1/-1;order:3}.topo img{width:150px}}
 </style>
 <div class="fita"><p class="so">Enviamos para todo o Brasil. Personalizamos no seu tema. Pedido pelo WhatsApp.</p><div id="fita" aria-hidden="true"></div></div>
-<header class="topo"><a href="#inicio"><img src="img/logo.webp" width="512" height="322" alt="Ari Papelaria Criativa"></a>
+<header class="topo"><a href="#inicio"><img src="img/logo.webp" width="520" height="327" alt="Ari Papelaria Criativa"></a>
 <div class="busca" role="search"><input type="search" id="busca" aria-label="Buscar produtos" placeholder="O que você procura?" autocomplete="off" enterkeyhint="search"><svg id="lupa" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><button id="limpa" aria-label="Limpar busca" hidden>×</button></div>
 <div class="acoes"><a href="https://wa.me/5527997040583" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 21l1.500-4.800A9 9 0 1 1 8 19.500z"/><path d="M8.500 10.500h7M8.500 14h4.500"/></svg></a>
 <button id="abrir-topo" aria-label="Meu pedido"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 10h18l-2 10H5zM7.500 10 11 3.500M16.500 10 13 3.500M9.500 13.500v3M14.500 13.500v3"/></svg><b id="conta" hidden></b></button></div></header>
